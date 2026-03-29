@@ -1,0 +1,86 @@
+body {
+font-family: 'Segoe UI', sans-serif;
+margin: 0;
+background: linear-gradient(135deg, #0f172a, #1e293b);
+color: white;
+}
+
+/* Container */
+.container {
+max-width: 900px;
+margin: auto;
+padding: 40px 20px;
+}
+
+/* Title */
+h1 {
+font-size: 2.5rem;
+text-align: center;
+background: linear-gradient(90deg, #38bdf8, #22c55e);
+-webkit-background-clip: text;
+color: transparent;
+}
+
+.subtitle {
+text-align: center;
+color: #94a3b8;
+margin-bottom: 30px;
+}
+
+/* Card */
+.card {
+background: rgba(255, 255, 255, 0.05);
+border: 1px solid rgba(255,255,255,0.1);
+backdrop-filter: blur(10px);
+border-radius: 15px;
+padding: 20px;
+margin: 20px 0;
+transition: transform 0.2s ease;
+}
+
+.card:hover {
+transform: scale(1.02);
+}
+
+/* Input */
+input {
+width: 70%;
+padding: 12px;
+border-radius: 8px;
+border: none;
+outline: none;
+}
+
+/* Button */
+button {
+padding: 12px 18px;
+margin-left: 10px;
+border: none;
+border-radius: 8px;
+background: linear-gradient(90deg, #22c55e, #4ade80);
+cursor: pointer;
+font-weight: bold;
+}
+
+/* Output box */
+.output {
+margin-top: 15px;
+padding: 15px;
+background: #020617;
+border-radius: 10px;
+font-size: 14px;
+line-height: 1.6;
+}
+
+/* Button link */
+.btn {
+display: block;
+text-align: center;
+margin-top: 30px;
+padding: 12px;
+background: linear-gradient(90deg, #38bdf8, #60a5fa);
+color: black;
+text-decoration: none;
+border-radius: 10px;
+font-weight: bold;
+}

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <title>Smart LLM Router - Details</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1>⚙️ System Details</h1>
+
+  <!-- User Flow -->
+
+  <div class="card">
+    <h2>👤 User Flow</h2>
+    <p>1. User enters prompt</p>
+    <p>2. Analyzer detects intent & complexity</p>
+    <p>3. Routing engine selects optimal model</p>
+    <p>4. Request sent to selected LLM</p>
+    <p>5. Response returned & logged</p>
+  </div>
+
+  <!-- Routing Logic -->
+
+  <div class="card">
+    <h2>🧠 Routing Logic</h2>
+    <pre>
+if "code" in prompt:
+    model = "GPT-4"
+elif len(prompt) < 50:
+    model = "Cheap Model"
+else:
+    model = "Balanced Model"
+    </pre>
+  </div>
+
+  <!-- Cost Comparison -->
+
+  <div class="card">
+    <h2>💰 Cost Optimization</h2>
+    <p><b>Without Router:</b> High cost, inefficient ❌</p>
+    <p><b>With Router:</b> Optimized model usage ✅</p>
+    <p><b>Estimated Savings:</b> 40–60%</p>
+  </div>
+
+  <!-- AWS Architecture -->
+
+  <div class="card">
+    <h2>☁️ AWS Architecture</h2>
+    <ul>
+      <li><b>API Gateway</b> – Handles incoming requests</li>
+      <li><b>Lambda</b> – Runs routing logic</li>
+      <li><b>Amazon Bedrock</b> – Access to multiple LLMs</li>
+      <li><b>DynamoDB</b> – Stores logs & feedback</li>
+      <li><b>CloudWatch</b> – Monitoring & analytics</li>
+    </ul>
+  </div>
+
+  <!-- Why It Matters -->
+
+  <div class="card">
+    <h2>🚀 Why This Matters</h2>
+    <p>✔ Reduces unnecessary AI costs</p>
+    <p>✔ Improves response quality</p>
+    <p>✔ Enables scalable AI usage in enterprises</p>
+  </div>
+
+<a href="index.html" class="btn">← Back to Home</a>
+
+</div>
+
+</body>
+</html>
